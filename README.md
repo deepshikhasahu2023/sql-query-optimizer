@@ -1,2 +1,12 @@
-# sql-query-optimizer
- A Python-based tool that analyzes SQL queries and provides intelligent optimization suggestions to improve database performance and efficiency.
+# SQL Query Optimization Engine
+
+## Features
+- Detects inefficient SQL patterns
+- Suggests optimization techniques
+- Helps improve query performance
+
+## Tech Stack
+- Python
+
+## How to Run
+python main.py
